@@ -1,0 +1,194 @@
+Roll,Name,Description
+1,Residential,"A cluster of towering apartment blocks rises from the frost, their facades sheer and unadorned, formed from pale grey stone that feels too smooth to be natural. Narrow windows march in strict rows. Many are still sealed behind opaque frost.
+
+Inside, the rooms are stark and geometric — concrete partitions, built-in shelving, recessed hearths without chimneys. Furniture remains where it was left: chairs tipped over mid-movement, bowls set upon tables, blankets stiff with rime. In some homes, the ice has preserved faint silhouettes within walls and floors.
+
+Searching a residence for ten minutes yields a small domestic treasure (coins, preserved food, simple jewelry) on a 1–3 on a d6. On a 1, something within the walls shifts or exhales, though no source is immediately visible.",Zone 1
+2,Gardens,"A wide expanse of rigidly planned greenery spreads between low, angular buildings. Stone planters form straight lines and perfect squares, now split by frost. Black soil lies beneath a crust of snow.
+
+Many plants are preserved as if caught mid-season: flowering vines frozen in bloom, fruit locked beneath clear ice, trees bent under permanent rime. Some greenery remains faintly warm to the touch.
+
+Disturbing the soil or cutting into a preserved plant requires a DC 12 CON save. On a failure, the cold seeps into the flesh for 1d4 damage and the character’s hands stiffen, suffering disadvantage on their next DEX check.",Zone 1
+3,Grand courtyard,"An immense open plaza stretches outward in harsh symmetry. The ground is paved in massive rectangular slabs, each precisely fitted. The surrounding buildings loom over it, unornamented and imposing.
+
+At the center stands a geometric monolith of dark stone, its purpose unclear. The wind moves strangely here, circling inward toward the monolith rather than outward.
+
+Sound carries unnaturally far across the courtyard. Any loud noise has a 2-in-6 chance of drawing attention from something within the surrounding structures.",Zone 1
+4,Canals,"An immense open plaza stretches outward in harsh symmetry. The ground is paved in massive rectangular slabs, each precisely fitted. The surrounding buildings loom over it, unornamented and imposing.
+
+At the center stands a geometric monolith of dark stone, its purpose unclear. The wind moves strangely here, circling inward toward the monolith rather than outward.
+
+Sound carries unnaturally far across the courtyard. Any loud noise has a 2-in-6 chance of drawing attention from something within the surrounding structures.",Zone 1
+5,Docks,"Wide stone platforms extend into a harbor choked with ice. Massive cranes of unfamiliar design stand motionless, their arms locked in place. Ships remain trapped in the frozen water, sails stiff and unmoving.
+
+The architecture here is particularly severe — thick pylons, heavy overhangs, long warehouse structures with blank facades and narrow entryways. The silence is complete, broken only by distant cracking ice.
+
+Searching a ship or warehouse for twenty minutes yields trade goods or maritime supplies on a 1–4 on a d6. On a 1, the ice shifts violently — all creatures must make a DC 12 DEX save or fall prone as the dock trembles.",Zone 1
+6,Market square,"A broad square surrounded by tiered, block-like structures. Stone stalls are built directly into the plaza floor, arranged in exact rows. Wide overhangs jut out overhead, supported by thick rectangular pillars.
+
+Goods remain frozen in place: bolts of cloth stiff as boards, baskets of fruit suspended in clear ice, cages containing long-dead livestock preserved mid-struggle. Coins glitter beneath frost on tabletops.
+
+Searching the stalls for ten minutes yields trade goods or valuables on a 1–4 on a d6. On a 1, a preserved merchant cracks free from the ice and collapses into powder at the touch, leaving behind something small and valuable in their grasp. [GREAT BOOK OF RANDOM TABLES - ITEMS IN A DUNGEON ROOM]",Zone 1
+7,Academy,"A vast educational complex formed of interlocking concrete blocks. Window slits run in rigid vertical lines. Interior halls are long and echoing, with stepped lecture chambers descending toward central speaking platforms.
+
+Desks remain bolted to the floor. Chalkboards bear diagrams of geometric sigils and arcane formulae, partially obscured by frost. In some rooms, faint blue light flickers from suspended crystal globes overhead.
+
+Spending ten minutes studying the diagrams allows a character to attempt a DC 13 INT check. On a success, they gain advantage on their next spellcasting roll or arcane-related check. On a failure, they suffer a splitting headache, taking 1d4 damage.",Zone 1
+8,Craters,"The regular grid of the city is violently interrupted here. Several massive circular craters gouge into the stone, their edges smooth and melted rather than shattered.
+
+At the center of each crater lies a depression of glassy, blackened stone. The air above them shimmers faintly. Frost does not cling here; the cold seems repelled.
+
+Approaching the center of a crater requires a DC 12 CON save. On a failure, the character feels intense vertigo and disadvantage on their next action as distant whispers echo in their mind.",Zone 1
+9,Government building,"The regular grid of the city is violently interrupted here. Several massive circular craters gouge into the stone, their edges smooth and melted rather than shattered.
+
+At the center of each crater lies a depression of glassy, blackened stone. The air above them shimmers faintly. Frost does not cling here; the cold seems repelled.
+
+Approaching the center of a crater requires a DC 12 CON save. On a failure, the character feels intense vertigo and disadvantage on their next action as distant whispers echo in their mind.",Zone 1
+10,Smithy,"A heavy industrial hall with thick smokestacks that pierce the frozen sky. Enormous furnaces line the walls, their interiors black and cold. Anvils of unfamiliar alloy sit beneath mechanical arms designed to assist in shaping metal.
+
+Tools remain neatly arranged. Blades and armor pieces lie half-finished, edges sharp and gleaming despite centuries of frost.
+
+If a furnace is re-lit, it burns with unnaturally pale flame. Forging or repairing equipment here grants advantage on the roll. However, each hour the furnace burns, roll a d6; on a 1, something in the chimney stirs and descends toward the heat.",Zone 1
+11,Ampitheatre,"A vast circular depression carved into the stone of the city, tiered seating rising in rigid geometric steps. The seats are severe and angular, built for function rather than comfort. Frost outlines every edge in white.
+
+At the center lies a perfectly flat stage of dark stone. No ornamentation, no backdrop — only a single narrow slit high above, admitting a shaft of pale light.
+
+Sound behaves strangely here. Any voice raised above a whisper echoes clearly through the tiers. A character speaking from the center may attempt a DC 12 CHA check; on a success, their words carry with unnatural authority, granting advantage on their next social roll. On a failure, their own voice answers back a heartbeat later — saying something they did not intend.",Zone 1
+12,Manor,"A block-like estate rising higher than the surrounding residences, its facade broken only by narrow vertical windows and a recessed entrance. The structure feels defensive rather than luxurious.
+
+Inside, the geometry is more complex than the common apartments — interlocking rooms, split-level chambers, broad staircases without railings. Furniture is sparse but finely crafted from pale wood and dark metal.
+
+Portraits hang along one corridor, each depicting the same severe-faced individual at different ages. The final frame is empty. If examined closely, the glass of the empty frame feels slightly warm.
+
+Searching the manor for fifteen minutes yields fine valuables on a 1–3 on a d6. On a 1, footsteps are heard ascending the stairs above, though no figure is visible.",Zone 2
+13,Columns,"An immense hall supported by towering rectangular pillars arranged in perfect rows. The ceiling is lost in shadow. The columns are carved from a material resembling stone, though faint veins of metallic sheen run through them.
+
+The spacing is exact, mathematically precise. After several minutes, it becomes difficult to judge distance between pillars — they seem closer together when not directly observed.
+
+Traveling through the hall requires a DC 13 WIS save. On a failure, the character becomes disoriented and emerges 1d4 × 10 feet off course from where they intended, as if the geometry briefly shifted.",Zone 2
+14,Library,"A severe and silent structure of thick walls and long horizontal windows. Shelving units are built directly into the concrete walls, forming grid-like recesses that house preserved volumes.
+
+The books are uniform in size and binding, labeled only with numbers. Frost coats the spines but does not damage the pages. Many texts contain architectural plans, census lists, arcane schematics, and treatises on containment. [GREAT BOOK OF RANDOM TABLES - BOOK TITLES]
+
+Spending ten minutes searching allows a DC 13 INT check. On a success, the character uncovers useful knowledge related to their current goal. On a failure, they find references to their own name written in an unfamiliar hand.",Zone 2
+15,Castle,"The highest structure yet encountered — a monumental fortress rising from a stepped foundation of blackened stone. Its surfaces are sharp and angular, devoid of banners or heraldry. The battlements are broad and bare.
+
+The gates stand open, though no sign of siege is visible. Within, vast halls ascend in brutal vertical lines, intersected by suspended walkways of dark metal.
+
+The air inside is noticeably colder. Any open flame burns dimmer here. While within the castle, all fire-based damage is reduced by 1 (minimum 1). If the party lingers more than an hour, roll a d6; on a 1, frost begins creeping visibly across exposed skin and armor.",Zone 2
+16,Statuary,"A wide plaza filled with statues arranged in rigid rows. Each figure stands upon a square plinth of pale stone. The statues are severe and stylized — long limbs, simplified faces, heavy angular cloaks.
+
+Many depict robed figures holding geometric devices. Others show ordinary citizens frozen mid-stride. A few plinths are empty, the stone surface atop them cracked.
+
+The statues are not ice. They are some smooth, stone-like substance. Touching one feels faintly warm.
+
+If a statue is damaged or toppled, all creatures in the area must make a DC 13 WIS save. On a failure, they briefly perceive the plaza as full of living figures turning to stare at them.",Zone 2
+17,Lake,"A vast, perfectly circular body of water lies sunken within the city. Its edges are reinforced with brutalist embankments of sheer stone. The ice covering the surface is dark and opaque.
+
+The water beneath is unnaturally still. No cracks mar the ice. At the very center, something large and angular can be seen far below the surface — perhaps a structure, perhaps a shadow.
+
+Breaking the ice requires great force. Anyone stepping onto it must make a DC 12 DEX save each round they move; failure causes spiderweb cracks to spread rapidly beneath their feet.
+
+If the ice is fully breached, the water below is not cold. It is painfully warm.",Zone 2
+18,Temple,"A stark monolithic structure shaped like an inverted step pyramid. Its entrance is a tall, narrow slit leading into a vast vertical chamber.
+
+The interior walls are unadorned save for a single repeated sigil carved again and again into the stone — a circle divided by descending lines. At the chamber’s center stands a low altar of black material that seems to absorb light.
+
+Kneeling before the altar for one minute allows a character to attempt a DC 14 WIS save. On a success, they receive a brief vision of Felstad before the calamity. On a failure, frost spreads across their shadow, lingering for hours.",Zone 2
+19,Foundry,"A sprawling industrial complex, its chimneys cracked and leaning. Massive channels for molten metal cut across the floor, now frozen mid-flow into jagged metallic waves.
+
+Gigantic molds hang suspended from chains, each shaped for unfamiliar devices. Some contain partially formed constructs fused into place.
+
+If a forge here is reignited, it does not produce normal flame. The heat distorts the air violently. Each hour of operation requires a DC 13 CON save from those nearby or suffer 1d6 damage from searing arcane backlash.
+
+Metal fashioned here feels unnaturally light in the hand.",Zone 2
+20,Crevasse,"The city simply ends here. A vast split in the stone runs in a jagged line as far as the eye can see. Buildings on either side tilt precariously toward the chasm.
+
+Peering down reveals no visible bottom — only darkness and faint glimmers of distant geometry, as though more of the city exists below at impossible angles.
+
+Crossing requires a careful climb or improvised bridge. Anyone descending into the crevasse must make a DC 14 WIS save after one minute. On a failure, they briefly perceive the city extending downward in an inverted reflection — and something moving within it.",Zone 2
+21,Cemetary,"A field of stark stone markers arranged in flawless rows. Each grave is marked by a low rectangular slab rather than a traditional headstone. No names are carved — only numbers.
+
+The ground is not frozen here. The soil is dark and soft, faintly warm to the touch. Frost gathers on the markers but never on the earth between them.
+
+Digging into a grave reveals not a body, but a hollow shaft descending deeper into darkness. After ten feet, the shaft ends in solid stone.
+
+If a grave is fully opened, all creatures nearby must make a DC 14 WIS save. On a failure, they briefly recall a memory that is not their own — standing in Felstad before the calamity.",Zone 2
+22,Armory,"A long, bunker-like structure reinforced with heavy walls and narrow firing slits. The entrance is sealed by thick metal doors, partially ajar.
+
+Inside, racks of weapons line the walls — spears with geometric heads, swords of pale alloy, crossbows built with strange repeating mechanisms. Many are preserved in perfect condition.
+
+Testing a weapon from this armory reveals it is unnaturally balanced. The first attack made with such a weapon gains advantage. However, on a natural 1, the weapon emits a sharp harmonic tone audible throughout the area.
+
+At the rear of the armory stands a sealed vault door, etched with containment sigils.",Zone 2
+23,Research zone,"A cluster of low, interconnected structures with minimal external features. The walls are thicker than elsewhere in the city. Small observation windows are set high above ground level.
+
+Inside, rooms are arranged around central chambers separated by reinforced barriers. Many walls bear scorch marks or long cracks that appear to have grown outward from within.
+
+Notes and diagrams remain pinned to metal boards — complex geometric formulae, cross-sections of crystalline structures, anatomical sketches that blend human and something else.
+
+Spending ten minutes examining the materials allows a DC 14 INT check. On a success, the character understands the general purpose of the facility: containment and study. On a failure, they feel briefly observed from behind the walls.",Zone 3
+24,Alchemical Labs,"A tall, narrow building filled with stacked platforms and suspended glass apparatus. Pipes run vertically through the structure, connecting retorts, vats, and sealed cylinders.
+
+Liquids of various colors remain trapped within thick glass vessels — deep blues, sickly greens, liquid gold that moves slightly even when undisturbed. Frost creeps along the outer surfaces but does not penetrate the glass.
+
+Breaking or uncorking a vessel releases its contents violently. Roll a d6:
+1–2: Explosive reaction (DC 14 DEX save or 2d6 damage)
+3–4: Dense toxic vapor (DC 13 CON save or poisoned for 1 minute)
+5–6: A semi-living alchemical mass emerges and attempts to flee.
+
+Some apparatus appear to be mid-distillation, as though paused in time.",Zone 3
+25,Wall,"An immense barrier of black stone rises before you, stretching impossibly high and vanishing into fog. It bisects the city cleanly, as though dividing it into two deliberate halves.
+
+The surface of the wall is featureless at first glance, but closer inspection reveals faint vertical seams — not doors, but impressions where doors might have once been.
+
+The air here feels heavier. Sound is muffled.
+
+Touching the wall requires a DC 15 WIS save. On a failure, the character briefly perceives the wall as transparent — revealing an inverted reflection of the city beyond it, where the sky hangs below and the ground arches overhead.
+
+There is no obvious way through. Yet occasionally, a seam seems slightly ajar when not directly observed.",Zone 3
+26,Astronomer's tower,"A tall, cylindrical structure rising above the surrounding blocks. Unlike other buildings, its upper half angles slightly off true vertical, as if twisted.
+
+Inside, a spiral ramp ascends along the outer wall, leading to an open observation chamber. The roof has split apart, revealing the sky — yet the stars visible above are unfamiliar.
+
+A massive brass orrery stands at the center, its spheres still turning slowly despite centuries of frost. The motion does not match the sky overhead.
+
+Interacting with the orrery requires a DC 15 INT check. On a success, the character glimpses a possible future of Felstad. On a failure, one star above flares briefly — and something notices the tower.",Zone 3
+27,Summoning circle,"A vast chamber open to the sky, its floor carved with an immense geometric sigil inlaid with dark metal. The circle spans nearly one hundred feet across, composed of interlocking lines and angular runes.
+
+The surrounding walls lean inward unnaturally, as though pressing toward the circle’s center. Frost never settles within the sigil itself.
+
+At the circle’s heart stands a shallow depression of blackened stone. The air above it shimmers faintly, distorting sight.
+
+Entering the central depression requires a DC 15 WIS save. On a failure, the character hears a voice speaking from beneath the stone — not pleading, not threatening, but patient.
+
+If blood is spilled within the circle, the metal lines briefly glow with pale light.",Zone 3
+28,Containment/Prison,"A colossal block of reinforced stone, windowless and seamless save for a single recessed entry. The doorway is flanked by thick pillars etched with repeated warding sigils.
+
+Inside, corridors branch at precise right angles, each lined with heavy doors of dark alloy. Small viewing slits are set at eye level. Many doors stand open. Others are bent outward from within.
+
+Cells are sparse and severe — a stone bench, a narrow drain in the floor, iron rings set into the walls. Some cells show signs of struggle. Others are immaculate.
+
+Closing a cell door requires a DC 14 STR check. Once closed, the temperature inside the cell drops rapidly. Any creature within must make a DC 13 CON save each round or take 1d4 cold damage.
+
+At the far end of the prison lies a corridor that slopes downward, its floor polished smooth.",Zone 3
+29,Memory Palace,"A sprawling structure of impossible geometry. Corridors fold back upon themselves. Rooms repeat with subtle differences. Staircases lead both upward and downward simultaneously.
+
+The architecture here is smoother, darker, almost polished. Walls sometimes display faint impressions of scenes: a council chamber in session, children playing in a courtyard, a figure in black ascending a tower.
+
+Entering a new chamber requires a DC 15 WIS save. On a failure, the character momentarily replaces someone within one of the memory-scenes, acting out a brief fragment of another life before snapping back.
+
+If a character intentionally attempts to alter a memory (touching a figure, speaking to it), roll a d6. On a 1–2, something in the palace becomes aware of them.
+
+All paths eventually bend toward a tall silhouette visible through distant archways: a narrow, black tower piercing a pale sky.",Zone 3
+30,Onyx Tower,"A slender spire of perfectly smooth black stone rises from the heart of Felstad. It is impossibly tall, yet appears within reach no matter how far one stands from it.
+
+The surface absorbs light. Frost cannot cling to it. The base is encircled by a ring of fractured stone as though the earth itself recoiled from its presence.
+
+The entrance is a single narrow opening without a door. Inside, a vast hollow shaft rises beyond sight. No stairs are visible. No sound echoes.
+
+Within the tower, all light sources dim by half their normal radius. Magic feels heavy, restrained.
+
+Anyone stepping fully inside must make a DC 16 WIS save. On a failure, they feel an immense presence below — vast, patient, and almost free.
+
+From somewhere deep within the tower, something exhales.",Zone 3

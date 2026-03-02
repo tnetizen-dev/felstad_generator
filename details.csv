@@ -1,0 +1,290 @@
+Roll,Name,Description
+1,Nothing,"The air is still and cold. If the party lingers for more than ten minutes, each character may attempt a DC 12 WIS save. On a failure, they become uneasy, convinced they are being observed — though no evidence supports it.",,,Zone 1
+2,Buzzing sound + Static distortion,"A low, persistent buzzing hum fills the air. It seems to emanate from no particular direction. Fine frost particles tremble slightly in place.
+
+Vision distorts at the edges — faint static-like ripples shimmer across surfaces, especially along straight lines and corners.
+
+Concentrating on spellcasting or delicate work requires a DC 12 CON save. On a failure, the buzzing spikes sharply, dealing 1d4 psychic damage as the character’s teeth vibrate painfully.",,,Zone 1
+3,Portal,"A tear in space hangs nearby — an oval distortion in the air, faintly luminous. It flickers between clarity and blur, revealing glimpses of another location: a forest in winter, a star-filled void, a dim stone corridor.
+
+The portal hums softly. Frost around it forms crystalline patterns that grow and recede in slow pulses.
+
+Stepping through transports the traveler to a random location d6 miles deeper into the city. Returning through it requires a DC 13 WIS save; on a failure, the portal shifts and deposits them somewhere unexpected within Felstad.
+
+The portal may close abruptly if disturbed.",,,Zone 1
+4,Unusual weather,"Weather manifests locally and unnaturally within this area. Snow may fall indoors. A warm wind may blow through sealed halls. Rain may fall upward toward the ceiling.
+
+The phenomenon extends roughly 30 feet in all directions and fades sharply at its boundary.
+
+If the weather is hazardous (hail, cutting wind, freezing rain), creatures within must make a DC 12 CON save each round or take 1 damage. The effect persists for 1d6 × 10 minutes.","1d6 Weather Effect
+
+1. Freezing Rain – Slick surfaces. Creatures moving more than half speed must succeed on a DC 12 DEX save or fall prone.
+
+2. Heavy Snowfall – Visibility reduced to 30 ft. Tracks are quickly buried.
+
+3. Dense Fog – Visibility reduced to 15 ft. Sound seems muffled.
+
+4. Hail of Black Ice – Sharp pellets fall violently. DC 12 CON save or take 1 damage per round exposed.
+
+5. Sudden Warm Wind – Frost melts rapidly. Ice becomes unstable within minutes.
+
+6. Stillness – The air becomes completely motionless. Sound carries twice as far.","1d6 Distortion
+
+1. Wrong Direction – Rain or snow falls sideways or upward.
+
+2. Strange Color – Precipitation is red, violet, or perfectly clear.
+
+3. Holographic Flicker – Weather appears solid but passes harmlessly through creatures.
+
+4. Delayed Motion – Precipitation hangs in the air for a heartbeat before falling.
+
+5. Inverted Temperature – Snow burns warm; rain chills like deep winter.
+
+6/ Echoing Weather – Every gust or drop produces a faint whispering chorus.",Zone 1
+5,Electric vibration in air,"The air crackles faintly. Hair stands on end. Metal objects hum softly when held.
+
+Tiny arcs of pale light occasionally jump between nearby surfaces. Frost fractures into delicate branching patterns.
+
+Any creature wearing metal armor must make a DC 13 DEX save when taking a sudden action (attacking, sprinting, casting). On a failure, a static discharge arcs outward, dealing 1d4 lightning damage to them and a nearby creature.
+
+If left undisturbed, the vibration gradually intensifies — as if building toward something.",,,Zone 1
+6,Darkness,"Light falters here.
+
+Torches burn at half radius. Magical light sources illuminate only half their normal distance. Shadows stretch too long, pooling unnaturally in corners and along ceilings.
+
+Beyond 30 feet, vision becomes indistinct even with darkvision.
+
+Any creature separated from the party by more than 30 feet must make a DC 13 WIS save after one minute. On a failure, they briefly lose sense of direction, hearing faint movement just out of sight.",,,Zone 1
+7,Starfield overhead,"The ceiling or sky above has vanished. In its place stretches a vast black expanse filled with unfamiliar stars.
+
+The constellations shift slowly, not matching the natural heavens. Some stars pulse faintly. Others move.
+
+If a character studies the starfield for one minute, they may attempt a DC 14 INT check:
+
+Success: Gain insight related to their current goal.
+
+Failure: One star brightens sharply — and the character feels momentarily observed.
+
+The starfield disappears if directly touched.",,,Zone 1
+8,Battlefield remains (PCs among the dead),"The ground is strewn with bodies frozen mid-conflict — armored figures locked in combat, shattered shields, snapped weapons.
+
+The corpses resemble the party.
+
+Their armor, gear, and posture mirror the PCs closely, though small details differ. Frost clings thickly to their faces.
+
+Each character who approaches their double must make a DC 14 WIS save. On a failure, they experience a flash of memory: the moment of their own death in this place.
+
+The bodies do not move. Unless disturbed.",,,Zone 1
+9,Luminous light and colors,"Brilliant ribbons of shifting color spill through the air like liquid aurora. Surfaces glow softly in hues not found in nature.
+
+The light casts no shadows. Frost refracts it into prismatic fractures along every edge.
+
+Spellcasting within the area surges unpredictably. After any spell is cast, roll a d6:
+1: The spell’s visual effect intensifies dramatically.
+2–5: No additional effect.
+6: The spell’s color changes violently and leaves a lingering afterimage for one minute.
+
+The colors fade slowly if not interacted with.",,,Zone 1
+10,Multiple portals,"Thin vertical tears shimmer throughout the area, each roughly door-sized. Some are stable; others flicker rapidly.
+
+Through them can be glimpsed fragments of other places: snow-covered forests, dim corridors, an inverted version of Felstad, the interior of a darkened building.
+
+Entering a portal transports the traveler to another portal 1d6 depth away (50/50 deeper/shallower). On a natural 1 when entering, the portal closes immediately after passage.
+
+Remaining within 10 feet of three or more portals at once requires a DC 14 WIS save each minute. On a failure, depth increases by 1 as space folds inward.",,,Zone 1
+11,Crystaline growth,"Jagged crystal formations erupt from floors, walls, and ceilings. Some are clear as glass; others are smoky, black, or faintly luminescent. They grow in sharp geometric angles, often intersecting architecture cleanly.
+
+The crystals hum faintly when touched.
+
+Moving through dense growth requires a DC 12 DEX save or take 1d4 slashing damage. If a crystal is deliberately broken, roll a d6:
+1–2: It shatters violently (1d6 damage in a 10-ft radius, DC 13 DEX for half).
+3–6: It rings like a bell, echoing unnaturally far.
+
+Some crystals contain shapes suspended within them.",,,Zone 2
+12,Unusual building material,"The architecture here is composed of an unfamiliar substance — smooth, matte, and faintly warm. It resembles stone but yields slightly under pressure, like hardened wax.
+
+Edges are too precise. Seams are invisible.
+
+Striking the material produces no echo. Sound is absorbed.
+
+If a character leans their weight against a wall, they feel a faint rhythmic pulse. Anyone concentrating for one minute must make a DC 13 WIS save. On a failure, they briefly sense the structure observing them in return.",,,Zone 2
+13,Uneven heights/levels,"The ground shifts subtly underfoot. Floors tilt at slight angles. Staircases do not align with expected landings. Balconies hang at irregular heights.
+
+Depth perception becomes unreliable — distances seem shorter or longer depending on viewing angle.
+
+Whenever a character moves more than 20 feet quickly (sprinting, charging, fleeing), they must succeed on a DC 12 DEX save or stumble, misjudging a step.
+
+Ranged attacks beyond 30 feet are made at disadvantage unless the attacker pauses to steady themselves.",,,Zone 2
+14,Frozen,"Everything here is locked in thick, opaque ice. Not merely coated — fully encased.
+
+Furniture, doors, stairways, even entire buildings may be trapped within massive translucent blocks. Shapes are visible within the ice: figures mid-motion, objects mid-fall.
+
+Breaking something free requires force and noise. Each significant strike forces a DC 13 STR check. On a failure, cracks spider outward unpredictably.
+
+The air is painfully cold. Each hour spent here requires a DC 13 CON save or suffer 1d4 cold damage.
+
+The ice is perfectly clear in some places — as if it formed instantly.",,,Zone 2
+15,Wild magic storm,"The air churns violently with invisible force. Sparks of color arc between surfaces. Wind howls in spirals though nothing visibly moves.
+
+Loose debris lifts briefly into the air before crashing down.
+
+Whenever a spell is cast, roll a d6:
+1: Spell targets shift randomly within 10 ft.
+2: Spell range doubles.
+3: Spell range halves.
+4: Spell effect produces a loud thunderclap.
+5: Spell manifests in distorted geometry (cubes stretch, lines bend).
+6: Spell triggers a second minor magical effect of the GM’s choosing.
+
+Non-spellcasters must make a DC 13 DEX save if moving quickly, as bursts of force shove unpredictably.
+
+The storm may dissipate abruptly — or intensify without warning.",,,Zone 2
+16,Ruined,"The structure here has collapsed partially or entirely. Walls lie shattered in angular slabs. Floors have buckled upward or dropped away entirely.
+
+Jagged rebar-like metal protrudes from broken stone. Frost gathers thick in the cracks.
+
+Moving through rubble at normal speed requires a DC 12 DEX save. On a failure, the character slips or twists an ankle, reducing speed by half for 1d4 rounds.
+
+If loud noise occurs, roll a d6. On a 1, unstable debris shifts violently, forcing everyone nearby to make a DC 13 DEX save or take 1d6 bludgeoning damage.",,,Zone 2
+17,Wild green growth,"Thick vines and dense vegetation choke the architecture. Moss carpets entire walls. Tree roots burst through concrete slabs.
+
+The green is vibrant and warm despite the cold elsewhere in Felstad. Leaves drip with condensation. Air feels humid.
+
+Movement through heavy growth reduces speed by half unless cleared. Cutting into the vegetation releases a burst of spores; creatures within 10 feet must make a DC 12 CON save or cough violently, losing their next reaction.
+
+The plants subtly orient toward sources of warmth.",,,Zone 2
+18,Turning gears under the street,"A deep grinding rumble vibrates through the ground. Sections of street tremble faintly in rhythmic pulses.
+
+In cracks between paving slabs, glimpses of massive metal gears can be seen slowly turning far below. The mechanism does not seem damaged by the calamity.
+
+Standing still for more than one minute requires a DC 13 DEX save. On a failure, the ground shifts suddenly, knocking the character prone.
+
+If the party remains for ten minutes, roll a d6. On a 1–2, a section of street slides aside slightly, revealing a narrow gap leading downward into darkness.",,,Zone 2
+19,Scattered books and papers everywhere,"Loose pages blanket the ground ankle-deep. Torn books lie open across floors and steps. Frost clings to parchment edges but does not consume them.
+
+The pages are filled with dense writing, diagrams, census records, and strange geometric drafts. Many are incomplete or abruptly end mid-sentence.
+
+Moving quickly through the area risks slipping; creatures moving more than half speed must make a DC 12 DEX save or fall prone.
+
+Spending ten minutes searching allows a DC 13 INT check. On a success, the character uncovers something relevant to their current location. On a failure, they find repeated references to a name they do not recognize — which is their own.",,,Zone 2
+20,Living fungal growth,"Thick mats of pale fungus cling to walls and ceilings. Bulbous growths pulse faintly, releasing soft clouds of spores when disturbed.
+
+The fungi glow dimly with cold blue light. Some form tall, pillar-like structures, hollow within.
+
+Breathing the spores requires a DC 13 CON save after one minute of exposure. On a failure, the character becomes mildly disoriented, suffering disadvantage on their next WIS check.
+
+If a fungal pillar is cut open, roll a d6:
+1–2: A cloud of choking spores erupts (1d6 poison damage, DC 13 CON for half).
+3–4: The interior is empty and warm.
+5–6: Something living inside flees deeper into the growth.
+
+The fungi appear to be feeding on something beneath the stone.",,,Zone 2
+21,Earthquakes,"A low tremor rolls through the ground without warning. Fine frost shakes loose from walls and ceilings.
+
+Cracks race across surfaces in sharp, angular lines. The tremor lasts only seconds — but it returns unpredictably.
+
+When this Detail is encountered, roll a d6:
+1–2: Minor tremor — DC 12 DEX save or fall prone.
+3–4: Violent shake — DC 14 DEX save or take 1d6 bludgeoning damage from falling debris.
+5–6: Structural shift — walls or streets tilt noticeably; paths may alter or partially collapse.
+
+If this result is rolled again at greater depth, increase the DCs by +1.",,,Zone 2
+22,Ghost of the city's past,"The air shimmers faintly. Figures begin to move through the space — translucent citizens of Felstad before the calamity.
+
+They walk their routines: conversing, carrying books, arguing, ascending staircases that may no longer exist. They do not see the party at first.
+
+After one minute, one ghost pauses and turns to look directly at a character.
+
+Speaking to a ghost requires a DC 14 CHA check. On a success, the ghost answers one question truthfully before fading. On a failure, the ghost’s expression twists in horror as frost spreads rapidly across the area.
+
+The temperature drops noticeably while the apparition remains.",,,Zone 3
+23,Unstable portals,"Small rifts tear open unpredictably across walls, floors, and mid-air. They flicker violently, never remaining stable for long.
+
+Through them can be glimpsed fractured scenes: inverted streets, distant stars, a snow-covered battlefield, the lower levels of the Onyx Tower.
+
+Each round spent within 20 feet of an unstable portal requires a DC 14 WIS save. On a failure, a character is pulled 10 feet toward it.
+
+Entering an unstable portal transports the character somewhere at the same or greater Depth (never shallower). On a natural 1 during transit, they emerge alone.
+
+The portals collapse after 1d6 rounds.",,,Zone 3
+24,Fire,"Flames burn here — steady and bright — despite the cold that grips the rest of Felstad.
+
+They cling to surfaces without consuming them. Ice melts nearby but reforms moments later. The fire gives off little smoke.
+
+Touching the flame deals 1d6 fire damage. However, objects ignited here do not burn normally; they glow and smolder without turning to ash.
+
+If a spell involving fire is cast in this area, roll a d6:
+1–2: The fire surges violently (double visible size).
+3–6: The flames bend inward toward the nearest vertical surface.
+
+The heat feels deliberate rather than natural.",,,Zone 3
+25,Impossible geometry,"Architecture here defies orientation. Staircases ascend into ceilings. Corridors narrow and widen unpredictably. Doors open onto walls that were not there before.
+
+Perspective shifts subtly when not directly observed.
+
+Whenever a character attempts to navigate quickly, they must make a DC 15 WIS save. On a failure, they arrive at a similar but incorrect location — same structure, slightly altered.
+
+Ranged attacks beyond 20 feet are made at disadvantage due to warped sightlines.
+
+If the party remains here too long, the path forward seems to bend toward a dark vertical silhouette in the distance.",,,Zone 3
+26,Fractured platforms,"The ground no longer forms continuous surfaces. Instead, massive slabs of stone float in mid-air, separated by gaps of black void or pale mist.
+
+Each platform drifts slowly, grinding softly as edges scrape together before drifting apart again. Some rotate lazily. Others tilt at slight angles.
+
+Jumping between platforms requires a DC 14 DEX save. On a failure, the character barely catches the edge, hanging until helped or succeeding on a DC 13 STR check to pull themselves up.
+
+If a platform is struck forcefully, roll a d6:
+1–2: It shifts violently, forcing all creatures on it to make a DC 14 DEX save or fall prone.
+3–6: It hums and drifts slightly closer to another slab.
+
+Far below, faint shapes suggest the city continues downward.",,,Zone 3
+27,Time dialation,"Movement here feels sluggish, as though pushing through invisible resistance. Sound lags slightly behind speech. Frost falls in slow motion before striking the ground normally.
+
+Clocks, spell durations, and flames behave inconsistently.
+
+Each round of combat, roll a d6:
+1: The round repeats for one character (they take their turn again immediately).
+2–5: Time behaves normally.
+6: A character’s action is delayed until the end of the round.
+
+Lingering here for more than ten minutes requires a DC 15 WIS save. On a failure, the character loses track of how long they’ve been present — it may have been minutes, or hours.",,,Zone 3
+28,Massive eye watching in the sky,"The sky splits open above, revealing a colossal, unblinking eye staring downward. Its iris is pale and geometric, like interlocking rings of stone and frost.
+
+It does not blink. It does not move. It simply watches.
+
+Shadows sharpen beneath its gaze.
+
+All creatures must make a DC 15 WIS save upon noticing it. On a failure, the character feels a surge of exposure — disadvantage on their next roll as their thoughts seem momentarily visible.
+
+If a character stares back for one full round, the pupil narrows slightly — and a distant, deep vibration rolls through the city.
+
+The eye vanishes if directly approached.",,,Zone 3
+29,Gravity distortion,"Up and down lose meaning.
+
+Loose debris drifts sideways. Snow falls toward walls. Characters feel weight pulling from multiple directions at once.
+
+At the start of each round, roll a d6:
+1–2: Gravity pulls toward a nearby wall.
+3–4: Gravity reverses upward.
+5–6: Gravity intensifies downward (movement speed halved).
+
+Creatures must make a DC 15 DEX save whenever gravity shifts suddenly or be knocked prone in the new direction.
+
+Falling damage applies normally — but the “ground” may not be where expected.
+
+Distant architecture appears folded along impossible axes.",,,Zone 3
+30,Cerebral distortion,"Reality fractures inward.
+
+A piercing pressure builds behind the eyes. Vision doubles. Speech echoes slightly out of sync.
+
+Without warning, consciousness shifts.
+
+All players exchange character sheets randomly.
+
+Memories remain their own — but bodies are not. Strength, wounds, spells, gear proficiency — all now belong to someone else.
+
+The effect lasts until the party completes a meaningful objective, leaves the area, or the GM decides the distortion relaxes.
+
+During the distortion, each character must make a DC 16 WIS save when attempting a complex action (spellcasting, special ability use, precision strike). On a failure, they hesitate — unsure how their borrowed body moves.
+
+Somewhere deep below, something stirs with amusement.",,,Zone 3
